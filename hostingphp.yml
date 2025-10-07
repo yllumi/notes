@@ -1,0 +1,15 @@
+project_name: Restoranku
+framework: codeigniter4
+php_version: 8.4
+database:
+  name: notes
+  user: notes
+  password: Pass4notes
+  host: localhost
+  port: 3306
+  auto_migrate: true
+  create_user: true
+commands:
+  - "composer install --no-dev --optimize-autoloader"
+  - "php spark migrate"
+  - "php spark db:seed NotesSeeder"
